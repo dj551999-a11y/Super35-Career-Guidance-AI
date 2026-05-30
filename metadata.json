@@ -1,0 +1,6 @@
+{
+  "name": "Super35 AI Career Guidance System",
+  "description": "Futuristic AI Career Counseling System for Indian students after 10th and 12th class, under Bhartiya Vaigyanik Protsahan Yojana.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
